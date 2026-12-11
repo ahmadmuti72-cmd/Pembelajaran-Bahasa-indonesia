@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Daftar Materi | BelajarTIK SMA</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="header">
+    <a class="logo" href="index.html">Belajar<span>TIK</span> SMA</a>
+    <nav class="nav" aria-label="Menu utama">
+      <a href="index.html">Beranda</a>
+      <a href="materi.html" aria-current="page">Materi</a>
+      <a href="kuis.html">Latihan</a>
+      <a href="#">Bantuan</a>
+    </nav>
+    <a class="btn btn-masuk" href="#">Masuk</a>
+  </header>
+
+  <main class="konten">
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+      <a href="index.html">Beranda</a> &gt; Materi
+    </nav>
+
+    <h1>Daftar Materi TIK</h1>
+
+    <form class="filter">
+      <label>Kelas
+        <select>
+          <option>Semua</option>
+          <option>Kelas X</option>
+          <option>Kelas XI</option>
+          <option>Kelas XII</option>
+        </select>
+      </label>
+      <label>Topik
+        <select>
+          <option>Semua</option>
+          <option>Jaringan</option>
+          <option>Pemrograman</option>
+        </select>
+      </label>
+      <input type="search" placeholder="Cari..." aria-label="Cari topik">
+    </form>
+
+    <div class="layout">
+      <aside class="samping">
+        <h2>Kelas</h2>
+        <label><input type="radio" name="kelas" checked> Kelas X</label>
+        <label><input type="radio" name="kelas"> Kelas XI</label>
+        <label><input type="radio" name="kelas"> Kelas XII</label>
+        <h2>Tipe materi</h2>
+        <label><input type="checkbox" checked> Teks</label>
+        <label><input type="checkbox" checked> Video</label>
+        <label><input type="checkbox"> Infografis</label>
+      </aside>
+
+      <section>
+        <article class="kartu-topik">
+          <div>
+            <h3>Jaringan Komputer</h3>
+            <p>5 sub-materi - 120 menit</p>
+          </div>
+          <a class="btn" href="detail-materi.html">Buka</a>
+        </article>
+        <article class="kartu-topik">
+          <div>
+            <h3>Algoritma Dasar</h3>
+            <p>4 sub-materi - 90 menit</p>
+          </div>
+          <a class="btn" href="detail-materi.html">Buka</a>
+        </article>
+      </section>
+    </div>
+
+    <nav class="paging" aria-label="Halaman">
+      Halaman:
+      <a href="#">&lt;</a>
+      <a href="#" aria-current="page">1</a>
+      <a href="#">2</a>
+      <a href="#">3</a>
+      <a href="#">&gt;</a>
+    </nav>
+  </main>
+
+  <footer class="footer">
+    <a href="#">Tentang</a>
+    <a href="#">Bantuan</a>
+    <a href="#">Kontak</a>
+    <a href="#">Kebijakan Privasi</a>
+  </footer>
+</body>
+</html>
